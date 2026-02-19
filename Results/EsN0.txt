@@ -1,0 +1,29 @@
+[CRC setting]
+   CRC 6 ITU: 0x03
+[Channel setting]
+   AWGN Ch.
+   block 0 len: 32 / 
+   Interleaver type: permutation
+[Polar setting]
+   Decoding: Suboptimal
+   N: 128, K_init: 4, K_end: 124, CRC-6, L: 8
+   16-QAM
+   Construction: 5G_Code_N128.txt
+[Target FER]
+   1.000e-05
+
+ [K 4] targetEsN0: 2.731
+ [K 12] targetEsN0: 3.151
+ [K 20] targetEsN0: 4.284
+ [K 28] targetEsN0: 6.005
+ [K 36] targetEsN0: 6.922
+ [K 44] targetEsN0: 7.947
+ [K 52] targetEsN0: 8.889
+ [K 60] targetEsN0: 9.459
+ [K 68] targetEsN0: 10.428
+ [K 76] targetEsN0: 11.323
+ [K 84] targetEsN0: 12.171
+ [K 92] targetEsN0: 12.794
+ [K 100] targetEsN0: 13.931
+ [K 108] targetEsN0: 15.780
+ [K 116] targetEsN0: 16.142
